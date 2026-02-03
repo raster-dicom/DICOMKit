@@ -829,12 +829,13 @@ This milestone is divided into modular sub-milestones based on complexity, allow
   - [x] `RetryResult` for detailed retry operation results
   - [x] `SOPClassRetryConfiguration` for per-SOP Class policies
   - [x] Integration with existing `ErrorCategory` and `CircuitBreaker`
-  - [ ] Dead letter queue for undeliverable files (deferred to store-and-forward)
-- [ ] Store-and-Forward:
+  - [x] Dead letter queue for undeliverable files
+- [x] Store-and-Forward:
   - [x] Queue files for later delivery
   - [x] Persistent queue (survives app restart)
   - [x] Automatic retry on connectivity restoration
   - [x] Queue management API (pause, resume, clear)
+  - [x] Dead letter queue integration for permanent failures
 - [x] Compression Optimization:
   - [x] On-the-fly compression for network efficiency
   - [x] Configurable compression level vs. speed tradeoff
